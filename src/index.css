@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-m3-primary: #005FAF;
+  --color-m3-on-primary: #ffffff;
+  --color-m3-primary-container: #d3e4ff;
+  --color-m3-on-primary-container: #001c3b;
+  --color-m3-surface: #ffffff;
+  --color-m3-surface-container: #f0f4f9;
+  --color-m3-surface-container-high: #e1e7ef;
+  --color-m3-surface-variant: #e0e2ec;
+  --color-m3-on-surface: #1a1c1e;
+  --color-m3-on-surface-variant: #43474e;
+  --color-m3-outline: #74777f;
+  --color-m3-outline-variant: #c3c7cf;
+  --color-m3-secondary-container: #d7e3f7;
+  --color-m3-on-secondary-container: #101c2b;
+}
+
+/* Base style resets if any */
+body {
+  background-color: #f7f9fc;
+}
